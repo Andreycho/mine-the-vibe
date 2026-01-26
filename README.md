@@ -1,4 +1,4 @@
-# 🔍 Vibe-Miner: Cross-Domain Sentiment Analysis
+# Vibe-Miner: Cross-Domain Sentiment Analysis
 
 An end-to-end Machine Learning project that explores the portability of sentiment analysis models between different domains: **Cinema (IMDB)** and **E-commerce (Amazon)**.
 
